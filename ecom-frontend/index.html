@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CartMitra Store</title>
+    
+    <!-- Smart Error Catcher Script -->
+    <script>
+      window.addEventListener('error', function(e) {
+        const errorDiv = document.createElement('div');
+        errorDiv.style.position = 'fixed';
+        errorDiv.style.top = '0';
+        errorDiv.style.left = '0';
+        errorDiv.style.width = '100%';
+        errorDiv.style.height = '100%';
+        errorDiv.style.backgroundColor = '#fee2e2';
+        errorDiv.style.color = '#991b1b';
+        errorDiv.style.padding = '20px';
+        errorDiv.style.fontFamily = 'monospace';
+        errorDiv.style.zIndex = '999999';
+        errorDiv.style.overflow = 'auto';
+        
+        errorDiv.innerHTML = `
+          <h1 style="font-size: 20px; font-weight: bold; margin-bottom: 10px;">🔴 Frontend Error Detected:</h1>
+          <p style="font-weight: bold; margin-bottom: 15px;">${e.message}</p>
+          <p><strong>File:</strong> ${e.filename}</p>
+          <p><strong>Line:</strong> ${e.lineno}:${e.colno}</p>
+          <p style="margin-top: 15px; font-size: 12px; color: #555;">Yeh error Acode mein check karke theek karenge!</p>
+        `;
+        document.body.appendChild(errorDiv);
+      });
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

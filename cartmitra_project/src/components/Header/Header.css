@@ -1,0 +1,107 @@
+/* Main Header Container */
+.main-header {
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  font-family: sans-serif;
+}
+
+/* Top Bar Styling */
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+/* Logo */
+.logo h2 {
+  margin: 0;
+  color: #333;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #ff3f6c; /* Vibrant pink/orange tone like fashion apps */
+}
+
+/* Search Bar Container */
+.search-container {
+  display: flex;
+  flex: 0 1 500px;
+  margin: 0 20px;
+}
+
+.search-container input {
+  width: 100%;
+  padding: 10px 15px;
+  border: 1px solid #e0e0e0;
+  border-right: none;
+  border-radius: 4px 0 0 4px;
+  outline: none;
+  background-color: #f5f5f6;
+  font-size: 14px;
+}
+
+.search-btn {
+  padding: 10px 20px;
+  background-color: #ff3f6c;
+  color: white;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Profile & Cart Actions */
+.header-actions {
+  display: flex;
+  gap: 25px;
+}
+
+.action-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+}
+
+.action-item .icon {
+  font-size: 20px;
+  margin-bottom: 2px;
+}
+
+.action-item p {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Navigation Categories Bar */
+.header-nav {
+  background-color: #ffffff;
+  padding: 10px 20px;
+}
+
+.header-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+  overflow-x: auto; /* Mobile screen par scroll ho sake */
+}
+
+.header-nav ul li {
+  font-size: 14px;
+  font-weight: 600;
+  color: #282c3f;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.header-nav ul li:hover {
+  color: #ff3f6c;
+}

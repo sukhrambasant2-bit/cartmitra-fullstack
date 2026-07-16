@@ -1,0 +1,23 @@
+0 verbose cli /data/data/com.termux/files/usr/bin/node /data/data/com.termux/files/usr/lib/node_modules/npm/bin/npm-cli.js
+1 info using npm@11.17.0
+2 info using node@v24.17.0
+3 silly config load:file:/data/data/com.termux/files/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/storage/emulated/0/ecom-frontend/.npmrc
+5 silly config load:file:/data/data/com.termux/files/home/.npmrc
+6 silly config load:file:/data/data/com.termux/files/usr/etc/npmrc
+7 verbose title npm exec vite --port 8080 --force --config /proc/self/fd/63
+8 verbose argv "exec" "--" "vite" "--port" "8080" "--force" "--config" "/proc/self/fd/63"
+9 verbose logfile logs-max:10 dir:/data/data/com.termux/files/home/.npm/_logs/2026-07-16T04_41_38_062Z-
+10 verbose logfile /data/data/com.termux/files/home/.npm/_logs/2026-07-16T04_41_38_062Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
+13 silly packumentCache heap:1174405120 maxSize:293601280 maxEntrySize:146800640
+14 http fetch GET 200 https://registry.npmjs.org/vite 1059ms (cache revalidated)
+15 silly packumentCache heap:1174405120 maxSize:293601280 maxEntrySize:146800640
+16 silly packumentCache heap:1174405120 maxSize:293601280 maxEntrySize:146800640
+17 verbose cwd /storage/emulated/0/ecom-frontend
+18 verbose os Linux 5.10.236-android12-9-00020-gf997514b333d-ab13743839
+19 verbose node v24.17.0
+20 verbose npm  v11.17.0
+21 verbose exit 1
+22 verbose code 1
